@@ -20,6 +20,7 @@ _In alphabetical order ..._
 * [Cole Nussbaumer Knaflic](http://www.storytellingwithdata.com/) - author of [Storytelling with Data](https://www.amazon.com/Storytelling-Data-Visualization-Business-Professionals/dp/1119002257/ref=sr_1_1?ie=UTF8&qid=1541433322&sr=8-1&keywords=storytelling+with+data)
 * [Andy Kriebel](http://www.vizwiz.com/) - Head Coach at [The Information Lab's](https://www.theinformationlab.co.uk/) [Data School](https://www.thedataschool.co.uk/)
 * [Kristin Sosulski](http://www.kristensosulski.com/) - Professor of data visualization at [NYU](http://www.stern.nyu.edu/faculty/bio/kristen-sosulski)
+* [Nathan Yau](https://flowingdata.com/) of [FlowingData](https://flowingdata.com/).
 
 ## Books
 ### Reading
