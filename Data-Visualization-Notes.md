@@ -8,9 +8,9 @@
 * *Know your audience!* What do they already know? What don't they know? How can you connect with them on a personal level? What analogies are appropriate and/or helpful?
 * Leave your audience with a party favor. Want them to do/know something? Make sure it is explicitly stated and is the last thing they hear.
 * Know your medium ...
-** If presenting in person then *you tell the story*. Visualizations only play a supporting role. Have as little text as possible, and very few pictures.
-** If a written report, text is king. Use it to complement your visualizations and to callout the key points.
-** If online, make it interactive! Invite your readers to explore!
+  * If presenting in person then *you tell the story*. Visualizations only play a supporting role. Have as little text as possible, and very few pictures.
+  * If a written report, text is king. Use it to complement your visualizations and to callout the key points.
+  * If online, make it interactive! Invite your readers to explore!
 * Cite your data source! Tell your audience where the data come from!
 * Use color sparingly.
 
